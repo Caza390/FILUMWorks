@@ -1,0 +1,49 @@
+/* ========================================
+   FILUM Works — Product Themes
+   ======================================== */
+
+/* FILUM Works */
+:root,
+.theme-works {
+    --background: #141414;
+    --surface: #202020;
+    --surface-hover: #292929;
+    --border: #404040;
+
+    --accent: #B8B8B8;
+    --accent-hover: #D4D4D4;
+
+    --text-primary: #EEEEEE;
+    --text-secondary: #A0A0A0;
+    --text-muted: #888888;
+}
+
+/* FILUM Circuits */
+.theme-circuits {
+    --background: #10151F;
+    --surface: #181F2C;
+    --surface-hover: #1C2A3A;
+    --border: #344454;
+
+    --accent: #5098CE;
+    --accent-hover: #70B0E0;
+
+    --text-primary: #F0F4F8;
+    --text-secondary: #A0B5CA;
+    --text-muted: #8296AA;
+}
+
+/* FILUM Audio — Reserved */
+.theme-audio {
+    --background: #15101F;
+    --surface: #20182C;
+    --surface-hover: #2C203A;
+    --border: #453453;
+
+    --accent: #A478CE;
+    --accent-hover: #BF96E5;
+
+    --text-primary: #F0EAF8;
+    --text-secondary: #BBA9CC;
+    --text-muted: #9482A5;
+}
