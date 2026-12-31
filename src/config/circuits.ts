@@ -5,6 +5,7 @@ export const circuitsRelease = {
     platform: 'Windows',
     architecture: 'x64',
     fileType: 'Executable installer (.exe)',
-    downloadUrl: '',
-    downloadEnabled: false,
+    fileSize: '223 MB',
+    downloadUrl: 'https://filum-circuits-download.caza390plays.workers.dev/download',
+    downloadEnabled: true,
 } as const
