@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
+
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
 
@@ -21,6 +22,24 @@ const router = createRouter({
             },
         },
     ],
+})
+
+router.afterEach((to) => {
+  let product = 'works'
+
+  if (to.path.startsWith('/circuits')) {
+    product = 'circuits'
+  } else if (to.path.startsWith('/audio')) {
+    product = 'audio'
+  }
+
+  const favicon = document.querySelector<HTMLLinkElement>(
+    'link[rel="icon"]'
+  )
+
+  if (favicon) {
+    favicon.href = `${import.meta.env.BASE_URL}icons/filum-${product}.svg`
+  }
 })
 
 router.afterEach((to) => {
